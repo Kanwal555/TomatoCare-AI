@@ -1,4 +1,6 @@
-﻿# TomatoCare AI: Tomato Leaf Disease Classification
+﻿**Live app:** https://tomatocare-ai1.streamlit.app/
+
+# TomatoCare AI: Tomato Leaf Disease Classification
 
 A custom CNN built from scratch in PyTorch that classifies tomato leaf images into 10 classes
 (9 diseases + healthy). Hyperparameters are tuned with Optuna, every experiment is tracked with MLflow,
