@@ -1,4 +1,4 @@
-# TomatoCare AI: Tomato Leaf Disease Classification
+﻿# TomatoCare AI: Tomato Leaf Disease Classification
 
 A custom CNN built from scratch in PyTorch that classifies tomato leaf images into 10 classes
 (9 diseases + healthy). Hyperparameters are tuned with Optuna, every experiment is tracked with MLflow,
@@ -46,7 +46,7 @@ start_demo.bat       starts MLflow UI and the app together (Windows)
 ```
 python -m venv .venv
 .venv\Scripts\activate
-pip install -r requirements.txt
+pip install -r requirements-full.txt
 
 python src/data_preprocessing.py        # needs data/raw/PlantVillage/ (not in repo)
 python src/train.py --epochs 8
