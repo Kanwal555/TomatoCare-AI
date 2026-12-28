@@ -1,0 +1,17 @@
+{
+  "total_files": 18160,
+  "valid_after_cleaning": 18146,
+  "removed_in_cleaning": 14,
+  "unreadable_files": 0,
+  "total_size_mb": 274.6,
+  "formats": {
+    ".jpg": 18159,
+    ".jpeg": 1
+  },
+  "image_sizes": {
+    "256x256": 18160
+  },
+  "color_modes": {
+    "RGB": 18160
+  }
+}

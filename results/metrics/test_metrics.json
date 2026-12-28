@@ -1,0 +1,79 @@
+{
+  "test_acc": 0.9423218221895665,
+  "macro_f1": 0.9290332949128299,
+  "report": {
+    "Bacterial_spot": {
+      "precision": 0.9263803680981595,
+      "recall": 0.9467084639498433,
+      "f1-score": 0.9364341085271318,
+      "support": 319.0
+    },
+    "Early_blight": {
+      "precision": 0.85,
+      "recall": 0.9066666666666666,
+      "f1-score": 0.8774193548387097,
+      "support": 150.0
+    },
+    "Late_blight": {
+      "precision": 0.9625468164794008,
+      "recall": 0.9017543859649123,
+      "f1-score": 0.9311594202898551,
+      "support": 285.0
+    },
+    "Leaf_Mold": {
+      "precision": 0.9624060150375939,
+      "recall": 0.8951048951048951,
+      "f1-score": 0.927536231884058,
+      "support": 143.0
+    },
+    "Septoria_leaf_spot": {
+      "precision": 0.9803149606299213,
+      "recall": 0.9360902255639098,
+      "f1-score": 0.9576923076923077,
+      "support": 266.0
+    },
+    "Spider_mites Two-spotted_spider_mite": {
+      "precision": 0.8458904109589042,
+      "recall": 0.9840637450199203,
+      "f1-score": 0.9097605893186004,
+      "support": 251.0
+    },
+    "Target_Spot": {
+      "precision": 0.9402985074626866,
+      "recall": 0.8957345971563981,
+      "f1-score": 0.9174757281553398,
+      "support": 211.0
+    },
+    "Tomato_Yellow_Leaf_Curl_Virus": {
+      "precision": 0.9883720930232558,
+      "recall": 0.9526774595267746,
+      "f1-score": 0.9701965757767914,
+      "support": 803.0
+    },
+    "Tomato_mosaic_virus": {
+      "precision": 0.8181818181818182,
+      "recall": 0.9642857142857143,
+      "f1-score": 0.8852459016393442,
+      "support": 56.0
+    },
+    "healthy": {
+      "precision": 0.9558232931726908,
+      "recall": 1.0,
+      "f1-score": 0.9774127310061602,
+      "support": 238.0
+    },
+    "accuracy": 0.9423218221895665,
+    "macro avg": {
+      "precision": 0.9230214283044431,
+      "recall": 0.9383086153239034,
+      "f1-score": 0.9290332949128299,
+      "support": 2722.0
+    },
+    "weighted avg": {
+      "precision": 0.9454141860081358,
+      "recall": 0.9423218221895665,
+      "f1-score": 0.9428004375510369,
+      "support": 2722.0
+    }
+  }
+}
