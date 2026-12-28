@@ -4,7 +4,7 @@ A custom CNN built from scratch in PyTorch that classifies tomato leaf images in
 (9 diseases + healthy). Hyperparameters are tuned with Optuna, every experiment is tracked with MLflow,
 and predictions are served through a Streamlit web app.
 
-Course: PAI | Author: <Your name>
+Course: PAI | Author: Kanwal Fatima, Pakiza Noor, Sara Sohail
 
 ## Results
 | Metric | Value |
